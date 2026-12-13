@@ -2,9 +2,7 @@
 <p align="center">
   <img src="./banner.svg" alt="Richard — Full-Stack Developer y Transmisiones Automáticas" width="100%">
 </p>
-<div align="center">
-<img src="./documentation.png" />
-</div>
+
 
 
 Soy Tecnico Especialista en Transmisiones Automaticas, CVT, DSG, ZF, etc. Direcciones Hidraulicas, Electricas y en ocasiones tambien hago trabajos de Mecanica en General, resuelvo problemas con Módulos de TCM, PCM, red CAN entre otros problemas eléctricos que en ocasiones se presentan y atiendo la gran mayoría de marcas de vehiculos.
